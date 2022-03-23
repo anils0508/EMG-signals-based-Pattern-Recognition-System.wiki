@@ -1,0 +1,3 @@
+Welcome to the EMG-signals-based-Pattern-Recognition-System wiki!
+
+The Repository consists of python code for the offline analysis of an EMG-based pattern recognition system. The code includes offline data pre-processing, segmentation, feature extraction, and classification routines of the system. Conventional time-domain features are used to create feature vectors, and the most popular LDA classifier is used to perform classification. GUI is also added to make it more interactive.
